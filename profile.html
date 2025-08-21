@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile card</title>
+</head>
+
+<style>
+    body{
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items:center;
+
+    }
+    .card{
+        background-color: pink;
+        /* border: 2px solid red; */
+        padding: 200px;
+        width: 10px;
+        text-align: center;
+    }
+    
+    .card:hover{
+        border:4px solid gold;
+    }
+
+</style>
+<body>
+    <div class="card" id="box">
+        <h1>Profile</h1>
+        <label>Name:</label>
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <small class="hint" id="nameHint"></small>
+
+        <label>Email:</label>
+        <input type="email" id="emailInput" placeholder="Enter your email">
+        <small class="hint" id="emailHint"></small>
+    </div>
+
+    
+    <script src="profile.js"></script>
+    
+</body>
+</html>

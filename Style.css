@@ -1,0 +1,31 @@
+
+
+:root{
+    --text-color:black;
+    --main-color:darkblue;
+    --bg-color:lightblue;
+    --font-size:16px;
+    --primary-color:white;
+    --font-color:lightgreen;
+}
+
+body{
+    background-color: var(--primary-color);;
+    text-align: center;
+    text-size-adjust: var(--font-size);
+    justify-content: center;
+}
+
+.card{
+    background-color: var(--bg-color);
+    border: 2px solid var(--primary-color);
+    padding: 50px;
+    text-align: center;
+    justify-content: center;
+    align-items:center;
+}
+button{
+    background-color: var(--bg-color);
+    color: var(--main-colour);
+    padding: 0.5rem;
+}

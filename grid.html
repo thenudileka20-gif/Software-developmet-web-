@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html Lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content = "width=device-width, intial-scale=1.0">
+        <title>Grid Templates</title>
+    </head>
+    <style>
+        .grid{
+            display:grid;
+            grid-template-columns: repeat(3,1fr);
+            
+            gap:20px;
+            padding:20px;
+        }
+        .box1{
+            background: lightcoral;
+            padding:40px;
+            text-align: center;
+            font-size:24px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(88,164,176,2);
+            transition: all 1s ease-in-out;
+        }
+        .box1:hover {
+        transform: rotate(360deg);
+            background-color: darkorchid;
+            color: white;
+        }
+        .box{
+            background: lightgreen;
+            padding: 20px;
+            height:150px;
+            border: 1px solid yellow;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(88,164,176,2);
+            transition: all 1s ease-in-out;
+        }
+        .box:hover{
+        transform: rotate(20deg);
+            background-color: grey;
+            color: white;
+        }
+
+    </style>
+    <body>
+        <div class="grid">
+            <div class="box1">1</div>
+            <div class="box1">2</div>
+            <div class="box1">3</div>
+            <div class="box1">4</div>
+            <div class="box1">5</div>
+            <div class="box1">6</div>
+        
+            <div class="box">Low
+                <p>Rs.100</p>
+            </div>
+            
+            <div class="box">Basic
+                <p></p>
+            </div>
+            <div class="box">Prem</div>
+        </div>
+    </body>
+</html>
